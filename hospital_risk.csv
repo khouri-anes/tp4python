@@ -1,0 +1,9 @@
+City,Department,Age,DaysAdmitted,DailyFee,Satisfaction,Readmitted,TotalCost,AgeGroup,HighCost,SatisfactionLevel,Rank,RiskScore,RiskCategory,CityCode
+Alger,Cardiology,45,200,4.5,200,No,900.0,Middle,No,Excellent,5.0,-286.5,Low,DZ-16
+Annaba,Neurology,60,150,3.8,300,Yes,570.0,Senior,No,Excellent,7.0,-502.0,Low,DZ-23
+Oran,Orthopedics,50,220,4.2,150,No,924.0,Senior,No,Excellent,4.0,-177.0,Low,DZ-31
+Alger,Cardiology,40,160,3.9,220,Yes,624.0,Middle,No,Excellent,6.0,-344.0,Low,DZ-16
+Oran,Neurology,70,280,3.5,280,No,980.0,Senior,No,Excellent,3.0,-407.0,Low,DZ-31
+Annaba,Orthopedics,35,210,4.7,160,No,987.0,Middle,No,Excellent,2.0,-205.5,Low,DZ-23
+Alger,Cardiology,30,290,4.0,210,Yes,1160.0,Middle,No,Excellent,1.0,-275.0,Low,DZ-16
+Oran,Neurology,55,90,3.5,290,No,315.0,Senior,No,Excellent,8.0,-507.5,Low,DZ-31
